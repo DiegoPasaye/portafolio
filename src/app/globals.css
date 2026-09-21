@@ -54,6 +54,8 @@
 .line-mask {
   overflow: hidden;
   display: block;
+  padding-block: 0.1em;
+  margin-block: -0.1em;
 }
 
 /* hide native cursor only where a custom one is active (fine pointers) */

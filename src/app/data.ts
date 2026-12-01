@@ -22,8 +22,11 @@ export const socials = [
   { href: 'mailto:pasayealvarado@gmail.com?subject=Hola%20te%20contacto%20por%20tu%20portafolio', icon: '/gmail.svg', label: 'Email' },
 ]
 
+// Cambiar a true para volver a mostrar Licita en todo el sitio.
+export const SHOW_LICITA = false
+
 export const stats = [
-  { value: 4, suffix: '', label: 'PROYECTOS DESTACADOS' },
+  { value: SHOW_LICITA ? 4 : 3, suffix: '', label: 'PROYECTOS DESTACADOS' },
   { value: 3, suffix: '', label: 'SECTORES' },
   { value: 18, suffix: '+', label: 'MESES DE EXPERIENCIA' },
 ]
@@ -71,7 +74,7 @@ export type Project = {
   demo?: string
 }
 
-export const projects: Project[] = [
+const allProjects: Project[] = [
   {
     slug: 'licita',
     name: 'Licita',
@@ -343,6 +346,8 @@ export const projects: Project[] = [
     ],
   },
 ]
+
+export const projects = allProjects.filter((p) => SHOW_LICITA || p.slug !== 'licita')
 
 export const secondaryCaseStudies: Project[] = [
   {

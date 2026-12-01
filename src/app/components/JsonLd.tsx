@@ -8,6 +8,7 @@
 
 import { serializeJsonLd } from '../lib/jsonld'
 import { SITE_URL } from '../site'
+import { SHOW_LICITA } from '../data'
 
 const SITE = SITE_URL
 
@@ -139,19 +140,23 @@ const jsonLd = {
         cssSelector: ['#presentation h1', '#presentation p', '#aboutMe p'],
       },
       hasPart: [
-        {
-          '@type': 'SoftwareApplication',
-          name: 'Licita',
-          alternateName: 'Licita por Nomatech',
-          url: `${SITE}/licita`,
-          description:
-            'Software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
-          applicationCategory: 'BusinessApplication',
-          applicationSubCategory:
-            'Software de preparación y automatización documental de licitaciones de obra pública',
-          operatingSystem: 'Web',
-          author: { '@id': `${SITE}/#person` },
-        },
+        ...(SHOW_LICITA
+          ? [
+            {
+              '@type': 'SoftwareApplication',
+              name: 'Licita',
+              alternateName: 'Licita por Nomatech',
+              url: `${SITE}/licita`,
+              description:
+                'Software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
+              applicationCategory: 'BusinessApplication',
+              applicationSubCategory:
+                'Software de preparación y automatización documental de licitaciones de obra pública',
+              operatingSystem: 'Web',
+              author: { '@id': `${SITE}/#person` },
+            }
+            ]
+          : []),
         {
           '@type': 'SoftwareSourceCode',
           name: 'Nakawé',
@@ -230,7 +235,7 @@ const jsonLd = {
           name: '¿Qué productos desarrolla Diego Pasaye?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Desarrolla productos web full stack y frontend para construcción, comercio electrónico, gobierno y servicios; entre ellos Licita, BarberDeck, Nakawé y PLADIERMO. También desarrolla sistemas de investigación cuantitativa en Python.',
+            text: `Desarrolla productos web full stack y frontend para construcción, comercio electrónico, gobierno y servicios; entre ellos ${SHOW_LICITA ? 'Licita, ' : ''}BarberDeck, Nakawé y PLADIERMO. También desarrolla sistemas de investigación cuantitativa en Python.`,
           },
         },
         {

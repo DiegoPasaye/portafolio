@@ -1,5 +1,6 @@
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
+import { SHOW_LICITA } from '../data'
 
 // Visible Q&A mirrored by FAQPage JSON-LD in JsonLd.tsx — highest-value GEO citability block
 // (gives AI assistants a direct, extractable answer to "Who is Diego Pasaye?").
@@ -10,7 +11,7 @@ const faqs = [
   },
   {
     q: '¿Qué productos desarrolla Diego Pasaye?',
-    a: 'Desarrolla productos web full stack y frontend para construcción, comercio electrónico, gobierno y servicios; entre ellos Licita, BarberDeck, Nakawé y Pladiermo.',
+    a: `Desarrolla productos web full stack y frontend para construcción, comercio electrónico, gobierno y servicios; entre ellos ${SHOW_LICITA ? 'Licita, ' : ''}BarberDeck, Nakawé y Pladiermo.`,
   },
   {
     q: '¿Cómo puedo contactar a Diego Pasaye?',

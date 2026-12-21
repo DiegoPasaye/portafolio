@@ -17,7 +17,7 @@ El cambio no estará verificable en `https://diegopasaye.dev` hasta que se despl
 | HTTPS y cabeceras | Correctas: respuesta HTML, HSTS, CSP y protección de tipo de contenido | Sin cambio necesario |
 | `robots.txt` | Accesible y permite rastreadores generales y de IA, incluidos GPTBot, OAI-SearchBot, ClaudeBot y PerplexityBot | Se conserva la política existente |
 | Sitemap | Solo exponía la portada y una fecha de modificación antigua | Incluye portada y cuatro rutas canónicas reales, sin fechas ficticias |
-| Páginas de proyecto | `/licita`, `/barberdeck`, `/nakawe` y `/pladiermo` devolvían 404 al auditar producción | Se generan estáticamente como páginas indexables |
+| Páginas de proyecto | `/licitacionesia`, `/barberdeck`, `/nakawe` y `/pladiermo` devolvían 404 al auditar producción | Se generan estáticamente como páginas indexables |
 | Metadata social | La portada tenía imagen válida de 1200×630, pero texto profesional obsoleto | Metadata específica por caso, canonical, Open Graph y Twitter Card |
 | Datos estructurados | La portada ya publicaba `Person`, `WebSite`, `ProfilePage` y `FAQPage` | Cada caso incorpora `WebPage` y `CreativeWork` enlazados a la identidad profesional |
 | GEO y contenido | La entidad, experiencia y proyectos publicados no estaban sincronizados con el perfil profesional actual | Copy factual, FAQs, `llms.txt` actualizado y casos individuales citables |
@@ -37,7 +37,7 @@ El cambio no estará verificable en `https://diegopasaye.dev` hasta que se despl
 
 El build de producción finalizó correctamente y generó 13 páginas estáticas. Los artefactos emitidos confirman:
 
-- sitemap con `https://diegopasaye.dev`, `/licita`, `/barberdeck`, `/nakawe` y `/pladiermo`;
+- sitemap con `https://diegopasaye.dev`, `/licitacionesia`, `/barberdeck`, `/nakawe` y `/pladiermo`;
 - canonical absoluto e imagen Open Graph en la portada y en cada caso;
 - `Person`, `WebSite`, `ProfilePage`, `FAQPage`, `WebPage` y `CreativeWork` en los documentos correspondientes.
 - los enlaces de proyecto dentro del schema principal apuntan a los casos de estudio canónicos de `diegopasaye.dev`.

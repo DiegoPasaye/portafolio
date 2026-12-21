@@ -101,8 +101,11 @@ export default function Hero() {
               Pasaye
             </span>
           </span>
+          <span data-fade className="mt-6 block font-mono text-sm font-normal leading-relaxed tracking-widest text-accent md:text-base">
+            DESARROLLADOR FULL STACK Y FRONTEND EN MORELIA
+          </span>
         </h1>
-        <p data-fade className="mt-6 max-w-md text-balance text-base text-muted md:text-lg">
+        <p data-fade className="mt-4 max-w-md text-balance text-base text-muted md:text-lg">
           {profile.tagline}
         </p>
       </div>

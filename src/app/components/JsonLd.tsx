@@ -8,7 +8,7 @@
 
 import { serializeJsonLd } from '../lib/jsonld'
 import { SITE_URL } from '../site'
-import { SHOW_LICITA } from '../data'
+import { faqs } from '../faqs'
 
 const SITE = SITE_URL
 
@@ -19,11 +19,12 @@ const jsonLd = {
       '@type': 'Person',
       '@id': `${SITE}/#person`,
       name: 'Diego Pasaye',
+      alternateName: ['DiegoPasaye', 'Diego Pasaye desarrollador'],
       givenName: 'Diego',
       familyName: 'Pasaye',
       url: SITE,
-      // image: add once a real hosted headshot exists in /public (boosts knowledge-panel eligibility).
-      jobTitle: 'Desarrollador Full Stack',
+      image: `${SITE}/opengraph-image`,
+      jobTitle: ['Desarrollador Full Stack', 'Desarrollador Frontend', 'Full Stack Developer'],
       description:
         'Desarrollador Full Stack con más de 18 meses de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información, con experiencia en productos web para construcción, comercio electrónico y gobierno.',
       email: 'mailto:pasayealvarado@gmail.com',
@@ -44,13 +45,10 @@ const jsonLd = {
         name: 'Universidad Tecnológica de Morelia',
         sameAs: 'https://www.utmorelia.edu.mx/',
       },
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Cumicsa Construcciones S.A. de C.V.',
-      },
       hasOccupation: {
         '@type': 'Occupation',
-        name: 'Full Stack Engineer',
+        name: 'Desarrollador Full Stack',
+        occupationLocation: { '@type': 'City', name: 'Morelia' },
         occupationalCategory: '15-1254.00', // O*NET-SOC: Web Developers
       },
       knowsAbout: [
@@ -82,6 +80,8 @@ const jsonLd = {
       sameAs: [
         'https://github.com/DiegoPasaye',
         'https://www.linkedin.com/in/diegopasaye/',
+        'https://x.com/diegopasayee',
+        'https://www.instagram.com/diegopasaye6/',
       ],
     },
     {
@@ -91,15 +91,13 @@ const jsonLd = {
       url: SITE,
       description:
         'Servicios de desarrollo de software full stack, automatización de procesos de licitación y plataformas web en Morelia, Michoacán.',
-      areaServed: {
-        '@type': 'GeoCircle',
-        geoMidpoint: {
-          '@type': 'GeoCoordinates',
-          latitude: 19.706,
-          longitude: -101.195,
-        },
-        geoRadius: '50000',
-      },
+      areaServed: [
+        { '@type': 'City', name: 'Morelia' },
+        { '@type': 'State', name: 'Michoacán' },
+        { '@type': 'Country', name: 'México' },
+      ],
+      serviceType: ['Desarrollo web full stack', 'Desarrollo frontend', 'Software a medida'],
+      image: `${SITE}/opengraph-image`,
       geo: {
         '@type': 'GeoCoordinates',
         latitude: 19.706,
@@ -140,23 +138,18 @@ const jsonLd = {
         cssSelector: ['#presentation h1', '#presentation p', '#aboutMe p'],
       },
       hasPart: [
-        ...(SHOW_LICITA
-          ? [
-            {
-              '@type': 'SoftwareApplication',
-              name: 'Licita',
-              alternateName: 'Licita por Nomatech',
-              url: `${SITE}/licita`,
-              description:
-                'Software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
-              applicationCategory: 'BusinessApplication',
-              applicationSubCategory:
-                'Software de preparación y automatización documental de licitaciones de obra pública',
-              operatingSystem: 'Web',
-              author: { '@id': `${SITE}/#person` },
-            }
-            ]
-          : []),
+        {
+          '@type': 'SoftwareApplication',
+          name: 'LicitacionesIA',
+          alternateName: 'LicitacionesIA por Nomatech',
+          url: `${SITE}/licitacionesia`,
+          sameAs: 'https://licitacionesia.nomatech.dev',
+          description:
+            'Software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
+          applicationCategory: 'BusinessApplication',
+          operatingSystem: 'Web',
+          author: { '@id': `${SITE}/#person` },
+        },
         {
           '@type': 'SoftwareSourceCode',
           name: 'Nakawé',
@@ -221,32 +214,11 @@ const jsonLd = {
       '@type': 'FAQPage',
       '@id': `${SITE}/#faq`,
       isPartOf: { '@id': `${SITE}/#website` },
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: '¿Quién es Diego Pasaye?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Diego Pasaye es Desarrollador Full Stack con más de 18 meses de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información por la Universidad Tecnológica de Morelia. Construye productos web con React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Qué productos desarrolla Diego Pasaye?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: `Desarrolla productos web full stack y frontend para construcción, comercio electrónico, gobierno y servicios; entre ellos ${SHOW_LICITA ? 'Licita, ' : ''}BarberDeck, Nakawé y PLADIERMO. También desarrolla sistemas de investigación cuantitativa en Python.`,
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Cómo puedo contactar a Diego Pasaye?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'By email at pasayealvarado@gmail.com, on GitHub at github.com/DiegoPasaye, or on LinkedIn at linkedin.com/in/diegopasaye.',
-          },
-        },
-      ],
+      mainEntity: faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.q,
+        acceptedAnswer: { '@type': 'Answer', text: faq.a },
+      })),
     },
   ],
 }

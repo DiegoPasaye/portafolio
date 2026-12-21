@@ -8,7 +8,7 @@ Add indexable project-detail pages to `diegopasaye.dev` so visitors can open a p
 
 The site will publish four static pages:
 
-- `/licita`
+- `/licitacionesia`
 - `/barberdeck`
 - `/nakawe`
 - `/pladiermo`
@@ -30,7 +30,7 @@ The records will cover these confirmed facts:
 
 | Project | Role | Public demo |
 | --- | --- | --- |
-| Licita | Development in a team | `https://licitacionfrontend.vercel.app` |
+| LicitacionesIA | Development in a team | `https://licitacionesia.nomatech.dev` |
 | BarberDeck | Product project | `https://www.barberdeck.com/` |
 | Nakawé | Frontend participation in a team | `https://nakawe.vercel.app` |
 | Pladiermo | Frontend participation | None supplied |

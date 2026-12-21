@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Publish exactly `/licita`, `/barberdeck`, `/nakawe`, and `/pladiermo`.
+- Publish exactly `/licitacionesia`, `/barberdeck`, `/nakawe`, and `/pladiermo`.
 - Use only the supplied project information; do not add metrics or unverified technical claims.
 - Add no dependencies.
 - Preserve existing homepage design, animation behavior, and external demos.
@@ -42,7 +42,7 @@
 
 ```ts
 export type Project = {
-  slug: 'licita' | 'barberdeck' | 'nakawe' | 'pladiermo'
+  slug: 'licitacionesia' | 'barberdeck' | 'nakawe' | 'pladiermo'
   name: string
   image: string
   summary: string
@@ -55,7 +55,7 @@ export type Project = {
 
 - [ ] **Step 2: Add factual overview and role fields for all four records**
 
-Use the provided descriptions for Licita, BarberDeck, Nakawé, and Pladiermo. Give Nakawé the supplied role `Participación en desarrollo frontend, dentro de un equipo de dos personas.` and omit a `demo` field for Pladiermo.
+Use the provided descriptions for LicitacionesIA, BarberDeck, Nakawé, and Pladiermo. Give Nakawé the supplied role `Participación en desarrollo frontend, dentro de un equipo de dos personas.` and omit a `demo` field for Pladiermo.
 
 - [ ] **Step 3: Export lookup primitives directly below the project records**
 
@@ -122,7 +122,7 @@ Render the back link to `/#projects`, image, heading, summary, `role`, overview 
 
 Run: `npm run build`
 
-Expected: build output lists `/projects/licita`, `/projects/barberdeck`, `/projects/nakawe`, and `/projects/pladiermo` as static routes.
+Expected: build output lists `/projects/licitacionesia`, `/projects/barberdeck`, `/projects/nakawe`, and `/projects/pladiermo` as static routes.
 
 ### Task 3: Link Portfolio Cards And Navigation
 
@@ -163,6 +163,6 @@ Use `href={`/#${link.id}`}` in `TopNav` so a visitor on a detail page reaches th
 
 Run: `npm run lint && npm run build`
 
-Run: `rg -o 'rel="canonical" href="[^"]+"|property="og:title" content="[^"]+"' .next/server/app/{licita,barberdeck,nakawe,pladiermo}.html`
+Run: `rg -o 'rel="canonical" href="[^"]+"|property="og:title" content="[^"]+"' .next/server/app/{licitacionesia,barberdeck,nakawe,pladiermo}.html`
 
 Expected: lint reports no errors; build succeeds; each generated project page contains its own canonical URL and Open Graph title.

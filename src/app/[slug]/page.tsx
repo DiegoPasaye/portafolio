@@ -80,7 +80,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               '@type': 'SoftwareApplication',
               '@id': `${canonicalUrl}#software`,
               name: project.name,
-              alternateName: project.slug === 'licita' ? 'Licita por Nomatech' : undefined,
+              alternateName: project.publisher ? `${project.name} por ${project.publisher}` : undefined,
+              sameAs: project.demo,
               url: canonicalUrl,
               applicationCategory: 'BusinessApplication',
               applicationSubCategory:
@@ -88,10 +89,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               operatingSystem: 'Web',
               inLanguage: 'es-MX',
               description: project.seoDescription,
-              creator:
-                project.slug === 'licita'
-                  ? { '@type': 'Organization', name: 'Nomatech' }
-                  : undefined,
+              creator: project.publisher
+                ? { '@type': 'Organization', name: project.publisher }
+                : undefined,
               author: { '@id': `${SITE_URL}/#person` },
               featureList: project.features,
               keywords: project.keyPhrases,

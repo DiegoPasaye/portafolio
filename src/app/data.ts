@@ -22,11 +22,8 @@ export const socials = [
   { href: 'mailto:pasayealvarado@gmail.com?subject=Hola%20te%20contacto%20por%20tu%20portafolio', icon: '/gmail.svg', label: 'Email' },
 ]
 
-// Cambiar a true para volver a mostrar Licita en todo el sitio.
-export const SHOW_LICITA = false
-
 export const stats = [
-  { value: SHOW_LICITA ? 4 : 3, suffix: '', label: 'PROYECTOS DESTACADOS' },
+  { value: 4, suffix: '', label: 'PROYECTOS DESTACADOS' },
   { value: 3, suffix: '', label: 'SECTORES' },
   { value: 18, suffix: '+', label: 'MESES DE EXPERIENCIA' },
 ]
@@ -39,7 +36,7 @@ export const skills = [
 ]
 
 export type ProjectSlug =
-  | 'licita'
+  | 'licitacionesia'
   | 'barberdeck'
   | 'nakawe'
   | 'pladiermo'
@@ -69,22 +66,23 @@ export type Project = {
   roleDetails?: string[]
   tools: string[]
   applicationSubCategory?: string
+  publisher?: string
   features?: string[]
   faqs: Array<{ question: string; answer: string }>
   demo?: string
 }
 
-const allProjects: Project[] = [
+export const projects: Project[] = [
   {
-    slug: 'licita',
-    name: 'Licita',
+    slug: 'licitacionesia',
+    name: 'LicitacionesIA',
     headline: 'Automatización de licitaciones públicas',
-    image: '/licitaProject.png',
+    image: '/licitacionesiaProject.png',
     summary:
       'Plataforma y software de automatización para preparar licitaciones de obra pública en México, estructurando documentos económicos, técnicos y legales en un flujo ágil y auditable.',
-    seoTitle: 'Licita | Automatización de licitaciones públicas | Diego Pasaye',
+    seoTitle: 'LicitacionesIA | Automatización de licitaciones públicas | Diego Pasaye',
     seoDescription:
-      'Caso de estudio de Licita: software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
+      'Caso de estudio de LicitacionesIA: software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
     keyPhrases: [
       'automatización de licitaciones',
       'software para licitaciones',
@@ -95,6 +93,7 @@ const allProjects: Project[] = [
       'preparación documental de licitaciones',
       'Compras MX licitaciones',
     ],
+    publisher: 'Nomatech',
     applicationSubCategory:
       'Software de preparación y automatización documental de licitaciones de obra pública',
     features: [
@@ -107,9 +106,9 @@ const allProjects: Project[] = [
       'Valida: Sistema de revisión previa con la regla central: la automatización prepara, el equipo profesional valida.',
     ],
     overview: [
-      'Licita es una plataforma y solución de software diseñada para digitalizar, centralizar y automatizar la preparación documental de licitaciones de obra pública en México.',
+      'LicitacionesIA es una plataforma y solución de software diseñada para digitalizar, centralizar y automatizar la preparación documental de licitaciones de obra pública en México.',
       'En el sector de la construcción e infraestructura pública, preparar una propuesta para convocatorias de dependencias oficiales exige coordinar expedientes de cientos de páginas, múltiples anexos técnicos, económicos y legales con plazos estrictos y un margen de error nulo. Un anexo incompleto o un fallo en los formatos oficiales implica la descalificación inmediata en Compras MX.',
-      'Licita transforma el proceso tradicional manual en un flujo estructurado y trazable que reduce tareas repetitivas de captura, garantiza consistencia matemática en los cálculos y permite al equipo enfocarse en la revisión estratégica antes de presentar la oferta.',
+      'LicitacionesIA transforma el proceso tradicional manual en un flujo estructurado y trazable que reduce tareas repetitivas de captura, garantiza consistencia matemática en los cálculos y permite al equipo enfocarse en la revisión estratégica antes de presentar la oferta.',
     ],
     sections: [
       {
@@ -160,7 +159,7 @@ const allProjects: Project[] = [
       {
         title: 'Compatibilidad y normatividad en México',
         paragraphs: [
-          'Licita está adaptada a los requerimientos de la Ley de Obras Públicas y Servicios Relacionados con las Mismas en México y contempla lineamientos de dependencias gubernamentales federales y estatales como CONAGUA, CAPUFE, SICT, SEDATU, CFE e IMSS.',
+          'LicitacionesIA está adaptada a los requerimientos de la Ley de Obras Públicas y Servicios Relacionados con las Mismas en México y contempla lineamientos de dependencias gubernamentales federales y estatales como CONAGUA, CAPUFE, SICT, SEDATU, CFE e IMSS.',
           'Las plantillas y estructuras documentales aseguran coherencia con los formatos exigidos en las licitaciones públicas y licitaciones simplificadas presentadas a través de Compras MX.',
         ],
       },
@@ -195,14 +194,14 @@ const allProjects: Project[] = [
     tools: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'Azure OCR', 'WebSockets', 'IA'],
     faqs: [
       {
-        question: '¿Qué es Licita y para qué sirve?',
+        question: '¿Qué es LicitacionesIA y para qué sirve?',
         answer:
-          'Licita es una plataforma de software diseñada para centralizar, estructurar y automatizar la preparación documental de licitaciones de obra pública en México, abarcando propuestas económicas, técnicas y legales.',
+          'LicitacionesIA es una plataforma de software diseñada para centralizar, estructurar y automatizar la preparación documental de licitaciones de obra pública en México, abarcando propuestas económicas, técnicas y legales.',
       },
       {
-        question: '¿Licita reemplaza a los analistas de precios unitarios o al equipo técnico?',
+        question: '¿LicitacionesIA reemplaza a los analistas de precios unitarios o al equipo técnico?',
         answer:
-          'No. La regla central de Licita es que la automatización prepara y el equipo profesional valida. El software elimina la fricción operativa y los errores de transcripción manual, pero cada cálculo y entregable requiere comprobación humana.',
+          'No. La regla central de LicitacionesIA es que la automatización prepara y el equipo profesional valida. El software elimina la fricción operativa y los errores de transcripción manual, pero cada cálculo y entregable requiere comprobación humana.',
       },
       {
         question: '¿Qué dependencias públicas y modalidades contempla el software?',
@@ -215,17 +214,17 @@ const allProjects: Project[] = [
           'El módulo económico centraliza insumos, costos horarios de maquinaria, factores de salario real (FASAR) y porcentajes de sobrecosto (indirectos, financiamiento y utilidad), propagando cualquier ajuste a todos los anexos del presupuesto de forma automática.',
       },
       {
-        question: '¿Qué tecnologías se utilizaron en el desarrollo de Licita?',
+        question: '¿Qué tecnologías se utilizaron en el desarrollo de LicitacionesIA?',
         answer:
           'El stack de ingeniería incluye Next.js, React, TypeScript, Python, FastAPI, SQLAlchemy, Azure Document Intelligence para OCR y WebSockets para actualización de progreso en tiempo real.',
       },
       {
-        question: '¿Cuál fue la participación de Diego Pasaye en Licita?',
+        question: '¿Cuál fue la participación de Diego Pasaye en LicitacionesIA?',
         answer:
           'Diego Pasaye participó como desarrollador Full Stack en un equipo de dos ingenieros (junto a Carlos Guijosa en Nomatech), desarrollando las interfaces web interactivas, la integración de APIs en FastAPI y la optimización del flujo documental.',
       },
     ],
-    demo: 'https://licitacionfrontend.vercel.app',
+    demo: 'https://licitacionesia.nomatech.dev',
   },
   {
     slug: 'barberdeck',
@@ -347,7 +346,6 @@ const allProjects: Project[] = [
   },
 ]
 
-export const projects = allProjects.filter((p) => SHOW_LICITA || p.slug !== 'licita')
 
 export const secondaryCaseStudies: Project[] = [
   {

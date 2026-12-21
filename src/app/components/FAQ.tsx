@@ -1,23 +1,7 @@
+import Link from 'next/link'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
-import { SHOW_LICITA } from '../data'
-
-// Visible Q&A mirrored by FAQPage JSON-LD in JsonLd.tsx — highest-value GEO citability block
-// (gives AI assistants a direct, extractable answer to "Who is Diego Pasaye?").
-const faqs = [
-  {
-    q: '¿Quién es Diego Pasaye?',
-    a: 'Diego Pasaye es Desarrollador Full Stack con más de 18 meses de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información por la Universidad Tecnológica de Morelia. Construye productos web con React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial.',
-  },
-  {
-    q: '¿Qué productos desarrolla Diego Pasaye?',
-    a: `Desarrolla productos web full stack y frontend para construcción, comercio electrónico, gobierno y servicios; entre ellos ${SHOW_LICITA ? 'Licita, ' : ''}BarberDeck, Nakawé y Pladiermo.`,
-  },
-  {
-    q: '¿Cómo puedo contactar a Diego Pasaye?',
-    a: 'By email at pasayealvarado@gmail.com, on GitHub at github.com/DiegoPasaye, or on LinkedIn at linkedin.com/in/diegopasaye.',
-  },
-]
+import { faqs } from '../faqs'
 
 export default function FAQ() {
   return (
@@ -32,6 +16,14 @@ export default function FAQ() {
             </Reveal>
           ))}
         </div>
+        <p className="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+          <Link href="/desarrollador-full-stack-morelia" className="hover:text-accent">
+            Desarrollador Full Stack en Morelia →
+          </Link>
+          <Link href="/desarrollador-frontend-morelia" className="hover:text-accent">
+            Desarrollador Frontend en Morelia →
+          </Link>
+        </p>
       </div>
     </section>
   )

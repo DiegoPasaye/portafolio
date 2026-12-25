@@ -35,7 +35,7 @@ export default function Projects() {
                 <p className="mt-3 text-sm leading-relaxed text-muted">{project.description}</p>
                 <p className="mt-4 font-mono text-xs text-faint">{project.role}</p>
                 <Link href={project.href} className="mt-6 inline-flex text-sm font-medium transition-colors hover:text-accent">
-                  Ver proyecto →
+                  Ver caso de {project.name} →
                 </Link>
               </article>
             ))}

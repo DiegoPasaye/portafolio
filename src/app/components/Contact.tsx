@@ -9,6 +9,9 @@ import { profile, socials } from '../data'
 // Public by design (ships in the HTML); rate-limited server-side. Get one free at https://web3forms.com.
 const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY
 
+// Detecta visitas que la analítica no ve, p. ej. alguien que llegó por recomendación de una IA.
+const sources = ['Google', 'ChatGPT', 'Perplexity', 'Gemini', 'Claude', 'LinkedIn', 'GitHub', 'Referral', 'Other']
+
 export default function Contact() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'ok' | 'error'>('idle')
 
@@ -98,6 +101,19 @@ export default function Contact() {
                   className="resize-none border-b border-line bg-transparent py-2 text-fg outline-none transition-colors placeholder:text-faint focus:border-fg"
                 />
               </label>
+              <label className="flex flex-col gap-2">
+                <span className="font-mono text-xs tracking-widest text-faint">HOW DID YOU FIND ME? (OPTIONAL)</span>
+                <select
+                  name="source"
+                  defaultValue=""
+                  className="border-b border-line bg-bg py-2 text-fg outline-none transition-colors focus:border-fg"
+                >
+                  <option value="">Select an option</option>
+                  {sources.map((source) => (
+                    <option key={source}>{source}</option>
+                  ))}
+                </select>
+              </label>
               <button
                 type="submit"
                 data-cursor
@@ -162,11 +178,6 @@ export default function Contact() {
             </div>
           </Reveal>
         </div>
-      </div>
-
-      <div className="mx-auto flex max-w-[1400px] flex-col gap-2 border-t border-line px-6 py-8 font-mono text-xs tracking-widest text-faint md:flex-row md:items-center md:justify-between md:px-10">
-        <span>© 2026 DIEGO PASAYE</span>
-        <span>BUILT WITH NEXT.JS · GSAP · TAILWIND</span>
       </div>
     </section>
   )

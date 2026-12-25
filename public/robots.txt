@@ -2,7 +2,9 @@
 # Public portfolio: search, retrieval, and AI-training crawlers are allowed.
 
 # Standard search engines and undisclosed crawlers.
+# Content Signals (search, ai-input, ai-train). Crawlers that do not support it ignore it.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # OpenAI: ChatGPT search, training, and user-requested retrieval.
@@ -54,8 +56,5 @@ Allow: /
 # Common Crawl is allowed for broad, long-term dataset availability.
 User-agent: CCBot
 Allow: /
-
-# Optional Content Signals declaration. Crawlers that do not support it ignore it.
-Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes
 
 Sitemap: https://diegopasaye.dev/sitemap.xml

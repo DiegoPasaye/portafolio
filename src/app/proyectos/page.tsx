@@ -20,11 +20,13 @@ export const metadata: Metadata = {
     url: '/proyectos',
     siteName: SITE_NAME,
     locale: 'es_MX',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
     title,
     description,
+    images: ['/opengraph-image'],
   },
 }
 
@@ -98,7 +100,7 @@ export default function ProjectsPage() {
               <h3 className="text-xl font-medium">{project.name}</h3>
               <p className="text-sm leading-relaxed text-muted">{project.summary}</p>
               <Link href={`/${project.slug}`} className="text-sm font-medium hover:text-accent">
-                Ver caso →
+                Ver caso de {project.name} →
               </Link>
             </article>
           ))}
@@ -122,7 +124,7 @@ export default function ProjectsPage() {
               <p className="mt-3 text-sm leading-relaxed text-muted">{project.description}</p>
               <p className="mt-4 font-mono text-xs text-faint">{project.role}</p>
               <Link href={project.href} className="mt-6 inline-flex text-sm font-medium hover:text-accent">
-                Ver proyecto →
+                Ver caso de {project.name} →
               </Link>
             </article>
           ))}

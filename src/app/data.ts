@@ -93,7 +93,7 @@ export const projects: Project[] = [
       'preparación documental de licitaciones',
       'Compras MX licitaciones',
     ],
-    publisher: 'Nomatech',
+    publisher: 'NoMaTech',
     applicationSubCategory:
       'Software de preparación y automatización documental de licitaciones de obra pública',
     features: [
@@ -184,7 +184,7 @@ export const projects: Project[] = [
         ],
       },
     ],
-    role: 'Desarrollo Full Stack en equipo (junto a Carlos Guijosa en Nomatech).',
+    role: 'Desarrollo Full Stack en equipo (junto a Carlos Guijosa en NoMaTech).',
     roleDetails: [
       'Co-diseño y arquitectura de la solución full-stack y modelo de datos para expedientes de licitación.',
       'Desarrollo frontend en React, Next.js y TypeScript para la navegación interactiva de expedientes, matrices de precios y control de estados.',
@@ -221,7 +221,7 @@ export const projects: Project[] = [
       {
         question: '¿Cuál fue la participación de Diego Pasaye en LicitacionesIA?',
         answer:
-          'Diego Pasaye participó como desarrollador Full Stack en un equipo de dos ingenieros (junto a Carlos Guijosa en Nomatech), desarrollando las interfaces web interactivas, la integración de APIs en FastAPI y la optimización del flujo documental.',
+          'Diego Pasaye participó como desarrollador Full Stack en un equipo de dos ingenieros (junto a Carlos Guijosa en NoMaTech), desarrollando las interfaces web interactivas, la integración de APIs en FastAPI y la optimización del flujo documental.',
       },
     ],
     demo: 'https://licitacionesia.nomatech.dev',
@@ -312,9 +312,9 @@ export const projects: Project[] = [
     image: '/pladiermoProject.jpeg',
     summary:
       'Plataforma Digital de Entrega-Recepción para el Municipio de Morelia. Participé en el desarrollo frontend de interfaces, formularios y recorridos de usuario para digitalizar procesos y actas de entrega-recepción.',
-    seoTitle: 'PLADIERMO: entrega-recepción digital en Morelia | Diego Pasaye',
+    seoTitle: 'Pladiermo: entrega-recepción digital en Morelia | Diego Pasaye',
     seoDescription:
-      'Caso de estudio de PLADIERMO: plataforma institucional para digitalizar los procesos y actas de entrega-recepción del Municipio de Morelia.',
+      'Caso de estudio de Pladiermo: plataforma institucional para digitalizar los procesos y actas de entrega-recepción del Municipio de Morelia.',
     keyPhrases: [
       'plataforma de entrega-recepción digital',
       'gobierno digital en Morelia',
@@ -329,16 +329,16 @@ export const projects: Project[] = [
     tools: ['Frontend', 'Gobierno digital'],
     faqs: [
       {
-        question: '¿Qué es PLADIERMO?',
-        answer: 'PLADIERMO es la Plataforma Digital de Entrega-Recepción para el Municipio de Morelia.',
+        question: '¿Qué es Pladiermo?',
+        answer: 'Pladiermo es la Plataforma Digital de Entrega-Recepción para el Municipio de Morelia.',
       },
       {
-        question: '¿Qué proceso digitaliza PLADIERMO?',
+        question: '¿Qué proceso digitaliza Pladiermo?',
         answer:
           'Digitaliza procesos y actas de entrega-recepción mediante interfaces, formularios y recorridos de usuario.',
       },
       {
-        question: '¿Cuál fue la participación de Diego Pasaye en PLADIERMO?',
+        question: '¿Cuál fue la participación de Diego Pasaye en Pladiermo?',
         answer:
           'Diego Pasaye participó en el desarrollo frontend institucional de interfaces, formularios y recorridos de usuario.',
       },

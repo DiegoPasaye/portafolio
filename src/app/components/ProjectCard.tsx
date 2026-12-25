@@ -80,7 +80,7 @@ export default function ProjectCard({
           data-cursor
           className="group/d mt-7 inline-flex items-center gap-2 text-sm font-medium"
         >
-          Ver proyecto
+          Ver caso de {project.name}
           <span className="transition-transform duration-300 group-hover/d:translate-x-1">→</span>
         </Link>
         {project.demo ? (
@@ -91,7 +91,7 @@ export default function ProjectCard({
             data-cursor
             className="group/d mt-7 ml-5 inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-fg"
           >
-            Ver sitio
+            Visitar sitio
             <span className="transition-transform duration-300 group-hover/d:translate-x-1">↗</span>
           </a>
         ) : null}

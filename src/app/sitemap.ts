@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { caseStudyProjects } from './data'
-import { SITE_URL } from './site'
+import { LAST_UPDATED, SITE_URL } from './site'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -10,6 +10,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/proyectos',
     ...caseStudyProjects.map((project) => `/${project.slug}`),
   ]
-  // Actualizar cuando cambie el contenido publicado.
-  return paths.map((path) => ({ url: `${SITE_URL}${path}`, lastModified: '2026-12-20' }))
+  return paths.map((path) => ({ url: `${SITE_URL}${path}`, lastModified: LAST_UPDATED }))
 }

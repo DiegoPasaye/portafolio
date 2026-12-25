@@ -10,6 +10,14 @@ const role: Role = {
     'Soy Diego Pasaye, desarrollador Frontend en Morelia. Convierto procesos y diseños en interfaces claras, adaptables a móvil y fáciles de usar.',
     'He desarrollado formularios y recorridos institucionales para el Municipio de Morelia y la experiencia de compra de una tienda de artesanías.',
   ],
+  facts: [
+    ['Ubicación', 'Morelia, Michoacán, México'],
+    ['Modalidad', 'En Morelia o en remoto, con equipos de México y del extranjero'],
+    ['Experiencia', 'Frontend en la Contraloría Municipal de Morelia (marzo a septiembre de 2024) y proyectos Full Stack desde 2025'],
+    ['Tecnologías', 'React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind CSS'],
+    ['Diseño', 'Maquetación a partir de Figma'],
+  ],
+  servicesHeading: 'Qué construye Diego Pasaye como desarrollador Frontend',
   services: [
     { heading: 'Interfaces en React y Next.js', description: 'Componentes reutilizables con TypeScript y renderizado en servidor para que el contenido sea indexable.' },
     { heading: 'Formularios y flujos', description: 'Capturas largas divididas en pasos, con validaciones y estados comprensibles.' },
@@ -19,7 +27,7 @@ const role: Role = {
   projects: [
     { slug: 'pladiermo', note: 'Frontend de la plataforma de entrega-recepción del Municipio de Morelia.' },
     { slug: 'nakawe', note: 'Interfaces y experiencia de usuario de un comercio electrónico de artesanías.' },
-    { slug: 'licitacionesia', note: 'Interfaces densas en datos para expedientes y matrices de precios, en equipo con Nomatech.' },
+    { slug: 'licitacionesia', note: 'Interfaces densas en datos para expedientes y matrices de precios, en equipo con NoMaTech.' },
     { slug: 'mia-bistro', note: 'Sitio de un bistró en Morelia con menú, reservaciones y ubicación.' },
   ],
   faqs: [
@@ -27,7 +35,7 @@ const role: Role = {
     { q: '¿Qué experiencia frontend tiene Diego Pasaye?', a: 'Fue desarrollador Frontend en la Contraloría Municipal de Morelia (marzo a septiembre de 2024) y después trabajó en proyectos Full Stack para Fundación Nakawé y Cumicsa Construcciones.' },
     { q: '¿Trabaja en remoto?', a: 'Sí. Está en Morelia y colabora en remoto con equipos de México y del extranjero.' },
   ],
-  related: { href: '/desarrollador-full-stack-morelia', label: 'Desarrollo Full Stack en Morelia' },
+  related: { href: '/desarrollador-full-stack-morelia', label: 'Compara Full Stack y Frontend' },
 }
 
 export const metadata = roleMetadata(role)

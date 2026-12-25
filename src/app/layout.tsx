@@ -6,6 +6,7 @@ import SmoothScroll from './components/SmoothScroll'
 import CustomCursor from './components/CustomCursor'
 import TopNav from './components/TopNav'
 import JsonLd from './components/JsonLd'
+import SiteFooter from './components/SiteFooter'
 import { SITE_URL } from './site'
 
 export const metadata: Metadata = {
@@ -77,12 +78,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="es-MX" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body>
+        {/* Cloudflare reemplaza los correos por "[email protected]" y solo los restaura con JavaScript;
+            los rastreadores de IA no lo ejecutan. Estos comentarios lo desactivan en la página. */}
+        <div hidden dangerouslySetInnerHTML={{ __html: '<!--email_off-->' }} />
         <JsonLd />
         <SmoothScroll>
           <CustomCursor />
           <TopNav />
           {children}
+          <SiteFooter />
         </SmoothScroll>
+        <div hidden dangerouslySetInnerHTML={{ __html: '<!--/email_off-->' }} />
       </body>
     </html>
   )

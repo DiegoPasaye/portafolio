@@ -11,7 +11,7 @@
 - [LicitacionesIA](https://diegopasaye.dev/licitacionesia): caso de estudio de automatización de licitaciones públicas de obra pública en México, estructuración de propuestas económicas (APU, FASAR), técnicas y legales.
 - [BarberDeck](https://diegopasaye.dev/barberdeck): caso de estudio de SaaS para barberías con asistente de IA y WhatsApp.
 - [Nakawé](https://diegopasaye.dev/nakawe): caso de estudio de e-commerce para una fundación mexicana, desarrollado en equipo.
-- [PLADIERMO](https://diegopasaye.dev/pladiermo): caso de estudio de plataforma de entrega-recepción para el Municipio de Morelia.
+- [Pladiermo](https://diegopasaye.dev/pladiermo): caso de estudio de plataforma de entrega-recepción para el Municipio de Morelia.
 - [CUMICSA](https://diegopasaye.dev/cumicsa): caso de estudio de desarrollo Full Stack corporativo para construcción e infraestructura en Morelia.
 - [MIA Bistro Caffé](https://diegopasaye.dev/mia-bistro): caso de estudio de desarrollo Full Stack gastronómico con menú, reservaciones, horario y ubicación.
 - [NoMaTech](https://diegopasaye.dev/nomatech): caso de estudio de desarrollo Full Stack corporativo para software a medida, IA y automatización.

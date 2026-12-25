@@ -18,7 +18,7 @@ export const faqs = [
   },
   {
     q: '¿Qué proyectos ha desarrollado Diego Pasaye?',
-    a: 'LicitacionesIA (software para licitaciones de obra pública, en equipo con Nomatech), BarberDeck (automatización para barberías con IA), Nakawé (comercio electrónico) y Pladiermo (gobierno digital), además de sitios como CUMICSA, MIA Bistro Caffé y NoMaTech.',
+    a: 'LicitacionesIA (software para licitaciones de obra pública, en equipo con NoMaTech), BarberDeck (automatización para barberías con IA), Nakawé (comercio electrónico) y Pladiermo (gobierno digital), además de sitios como CUMICSA, MIA Bistro Caffé y NoMaTech.',
   },
   {
     q: '¿Cómo puedo contactar a Diego Pasaye?',

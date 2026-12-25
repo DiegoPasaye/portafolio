@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getProjectBySlug, profile, type ProjectSlug } from '../data'
 import { serializeJsonLd } from '../lib/jsonld'
-import { SITE_NAME, SITE_URL } from '../site'
+import { LAST_UPDATED, SITE_NAME, SITE_URL } from '../site'
 
 export type Role = {
   path: string
@@ -10,8 +10,11 @@ export type Role = {
   description: string
   heading: string
   intro: string[]
+  facts: Array<[label: string, value: string]>
+  servicesHeading: string
   services: Array<{ heading: string; description: string }>
   projects: Array<{ slug: ProjectSlug; note: string }>
+  comparison?: { heading: string; intro: string; columns: string[]; rows: string[][] }
   faqs: Array<{ q: string; a: string }>
   related: { href: string; label: string }
 }
@@ -30,8 +33,16 @@ export function roleMetadata(role: Role): Metadata {
       locale: 'es_MX',
       images: ['/opengraph-image'],
     },
+    twitter: {
+      card: 'summary_large_image',
+      title: role.title,
+      description: role.description,
+      images: ['/opengraph-image'],
+    },
   }
 }
+
+const cell = 'border-b border-line py-3 pr-3 text-left align-top md:pr-6'
 
 export default function RolePage({ role }: { role: Role }) {
   const url = `${SITE_URL}${role.path}`
@@ -45,6 +56,7 @@ export default function RolePage({ role }: { role: Role }) {
         name: role.title,
         description: role.description,
         inLanguage: 'es-MX',
+        dateModified: LAST_UPDATED,
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#person` },
       },
@@ -79,8 +91,20 @@ export default function RolePage({ role }: { role: Role }) {
         ))}
       </div>
 
+      <table className="mt-10 w-full border-t border-line text-sm leading-relaxed">
+        <caption className="sr-only">Datos de {profile.name}</caption>
+        <tbody>
+          {role.facts.map(([label, value]) => (
+            <tr key={label}>
+              <th scope="row" className={`${cell} w-32 font-medium md:w-48`}>{label}</th>
+              <td className={`${cell} text-muted`}>{value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
       <section className="mt-16 border-t border-line pt-10">
-        <h2 className="text-3xl font-semibold tracking-tight">Qué puedo construir</h2>
+        <h2 className="text-3xl font-semibold tracking-tight">{role.servicesHeading}</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {role.services.map((s) => (
             <div key={s.heading} className="rounded-xl border border-line bg-surface p-6">
@@ -92,7 +116,7 @@ export default function RolePage({ role }: { role: Role }) {
       </section>
 
       <section className="mt-16 border-t border-line pt-10">
-        <h2 className="text-3xl font-semibold tracking-tight">Trabajo que lo respalda</h2>
+        <h2 className="text-3xl font-semibold tracking-tight">Proyectos de {profile.name} que lo respaldan</h2>
         <ul className="mt-8 space-y-6">
           {role.projects.map(({ slug, note }) => (
             <li key={slug}>
@@ -104,6 +128,34 @@ export default function RolePage({ role }: { role: Role }) {
           ))}
         </ul>
       </section>
+
+      {role.comparison ? (
+        <section className="mt-16 border-t border-line pt-10">
+          <h2 className="text-3xl font-semibold tracking-tight">{role.comparison.heading}</h2>
+          <p className="mt-6 leading-relaxed text-muted">{role.comparison.intro}</p>
+          <div className="mt-8 overflow-x-auto">
+            <table className="w-full text-sm leading-relaxed">
+              <thead>
+                <tr>
+                  {role.comparison.columns.map((column) => (
+                    <th key={column} scope="col" className={`${cell} font-medium`}>{column}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {role.comparison.rows.map(([label, ...values]) => (
+                  <tr key={label}>
+                    <th scope="row" className={`${cell} font-medium`}>{label}</th>
+                    {values.map((value) => (
+                      <td key={value} className={`${cell} text-muted`}>{value}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ) : null}
 
       <section className="mt-16 border-t border-line pt-10">
         <h2 className="text-3xl font-semibold tracking-tight">Preguntas frecuentes</h2>

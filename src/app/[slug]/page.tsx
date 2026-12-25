@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getProjectBySlug, projectSlugs } from '../data'
 import { serializeJsonLd } from '../lib/jsonld'
-import { SITE_NAME, SITE_URL } from '../site'
+import { LAST_UPDATED, SITE_NAME, SITE_URL } from '../site'
 
 type ProjectPageProps = {
   params: Promise<{ slug: string }>
@@ -71,6 +71,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         description: project.seoDescription,
         keywords: project.keyPhrases,
         inLanguage: 'es-MX',
+        dateModified: LAST_UPDATED,
         isPartOf: { '@id': `${SITE_URL}/#website` },
         mainEntity: { '@id': `${canonicalUrl}#project` },
       },
@@ -209,7 +210,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <p className="mt-6 text-lg leading-relaxed text-muted">{project.summary}</p>
 
           <div className="mt-10 border-y border-line py-6">
-            <p className="font-mono text-xs tracking-widest text-faint">PARTICIPACIÓN</p>
+            <h2 className="font-mono text-xs tracking-widest text-faint">PARTICIPACIÓN DE DIEGO PASAYE</h2>
             <p className="mt-3 leading-relaxed text-muted">{project.role}</p>
             {project.roleDetails && project.roleDetails.length > 0 ? (
               <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-muted">
@@ -224,7 +225,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </div>
 
           <div className="mt-8">
-            <p className="font-mono text-xs tracking-widest text-faint">ENFOQUE</p>
+            <h2 className="font-mono text-xs tracking-widest text-faint">TECNOLOGÍAS Y ENFOQUE</h2>
             <div className="mt-4 flex flex-wrap gap-2">
               {project.tools.map((tool) => (
                 <span key={tool} className="rounded-full border border-line px-3 py-1 font-mono text-xs text-faint">
@@ -235,7 +236,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </div>
 
           <div className="mt-8">
-            <p className="font-mono text-xs tracking-widest text-faint">TEMAS</p>
+            <h2 className="font-mono text-xs tracking-widest text-faint">TEMAS</h2>
             <ul className="mt-4 flex flex-wrap gap-2" aria-label={`Temas de ${project.name}`}>
               {project.keyPhrases.map((phrase) => (
                 <li key={phrase} className="rounded-full border border-line px-3 py-1 font-mono text-xs text-faint">
@@ -252,7 +253,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               rel="noreferrer"
               className="mt-10 inline-flex items-center gap-2 rounded-full bg-fg px-6 py-3 text-sm font-medium text-bg transition-transform hover:scale-[1.02]"
             >
-              Ver sitio
+              Visitar el sitio de {project.name}
               <span>↗</span>
             </a>
           ) : null}
@@ -261,6 +262,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
       <section className="mt-20 max-w-3xl border-t border-line pt-10 md:mt-32 md:pt-14">
         <p className="font-mono text-xs tracking-widest text-accent">SOBRE EL PROYECTO</p>
+        <h2 className="mt-4 text-3xl font-semibold tracking-tight">Qué es {project.name}</h2>
         <div className="mt-8 flex flex-col gap-6 text-lg leading-relaxed text-muted">
           {project.overview.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>

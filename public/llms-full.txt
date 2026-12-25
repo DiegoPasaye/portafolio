@@ -32,7 +32,7 @@ Desarrolló, junto con un equipo de dos personas, una plataforma de comercio ele
 
 Morelia, Michoacán, México. Marzo de 2024 a septiembre de 2024.
 
-Participó en el desarrollo frontend de PLADIERMO, con interfaces, formularios y recorridos de usuario para digitalizar procesos y actas de entrega-recepción.
+Participó en el desarrollo frontend de Pladiermo, con interfaces, formularios y recorridos de usuario para digitalizar procesos y actas de entrega-recepción.
 
 ## Case studies
 
@@ -43,7 +43,7 @@ Catálogo de casos de estudio: https://diegopasaye.dev/proyectos
 Canonical portfolio page: https://diegopasaye.dev/licitacionesia
 Short summary: LicitacionesIA es una plataforma y software de automatización para preparar licitaciones de obra pública en México, estructurando documentos económicos (análisis de precios unitarios, FASAR, costos horarios, indirectos), técnicos y legales.
 Technologies: React, Next.js, TypeScript, Python, FastAPI, SQLAlchemy, Azure Document Intelligence (OCR), WebSockets.
-Role: Diego Pasaye colaboró como Desarrollador Full Stack en un equipo de dos ingenieros (junto a Carlos Guijosa en Nomatech), desarrollando interfaces web interactivas, integración de APIs y optimización del flujo documental.
+Role: Diego Pasaye colaboró como Desarrollador Full Stack en un equipo de dos ingenieros (junto a Carlos Guijosa en NoMaTech), desarrollando interfaces web interactivas, integración de APIs y optimización del flujo documental.
 
 ### BarberDeck
 
@@ -57,11 +57,11 @@ Canonical portfolio page: https://diegopasaye.dev/nakawe
 
 Nakawé es una plataforma de comercio electrónico desarrollada en equipo para una fundación mexicana enfocada en tradiciones artesanales, sostenibilidad y desarrollo de comunidades. La participación de Diego estuvo enfocada en el desarrollo de interfaces y experiencias de usuario.
 
-### PLADIERMO
+### Pladiermo
 
 Canonical portfolio page: https://diegopasaye.dev/pladiermo
 
-PLADIERMO es la Plataforma Digital de Entrega-Recepción para el Municipio de Morelia. Diego participó en el desarrollo frontend de interfaces, formularios y recorridos de usuario para digitalizar procesos institucionales.
+Pladiermo es la Plataforma Digital de Entrega-Recepción para el Municipio de Morelia. Diego participó en el desarrollo frontend de interfaces, formularios y recorridos de usuario para digitalizar procesos institucionales.
 
 ### Polymarket Probability Research Bot
 

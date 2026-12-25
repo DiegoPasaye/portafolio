@@ -1,18 +1,18 @@
 // Structured data (JSON-LD) for diegopasaye.dev — GEO entity recognition.
-// Render once inside the App Router <body> (e.g. in app/layout.tsx, before {children}).
-// Server component: the JSON ships in the initial HTML so AI crawlers (GPTBot,
+// Server components: the JSON ships in the initial HTML so AI crawlers (GPTBot,
 // ClaudeBot, PerplexityBot) and Google see it without executing JavaScript.
 //
-// @graph combines Person (priority entity) + WebSite + ProfilePage and cross-links
-// them by @id. Replace IMAGE placeholders once a real profile photo / OG image exists.
+// - JsonLd (layout, every page): the entities, Person + Service + WebSite.
+// - HomeJsonLd (home only): ProfilePage + FAQPage, because that content is only
+//   visible there and Google asks for markup to match what the visitor sees.
 
 import { serializeJsonLd } from '../lib/jsonld'
-import { SITE_URL } from '../site'
+import { LAST_UPDATED, SITE_URL } from '../site'
 import { faqs } from '../faqs'
 
 const SITE = SITE_URL
 
-const jsonLd = {
+const entitiesJsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
@@ -34,11 +34,6 @@ const jsonLd = {
         addressLocality: 'Morelia',
         addressRegion: 'Michoacán',
         addressCountry: 'MX',
-      },
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: 19.706,
-        longitude: -101.195,
       },
       alumniOf: {
         '@type': 'CollegeOrUniversity',
@@ -85,9 +80,9 @@ const jsonLd = {
       ],
     },
     {
-      '@type': 'ProfessionalService',
+      '@type': 'Service',
       '@id': `${SITE}/#service`,
-      name: 'Diego Pasaye — Desarrollo de Software',
+      name: 'Desarrollo de software en Morelia',
       url: SITE,
       description:
         'Servicios de desarrollo de software full stack, automatización de procesos de licitación y plataformas web en Morelia, Michoacán.',
@@ -98,24 +93,13 @@ const jsonLd = {
       ],
       serviceType: ['Desarrollo web full stack', 'Desarrollo frontend', 'Software a medida'],
       image: `${SITE}/opengraph-image`,
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: 19.706,
-        longitude: -101.195,
-      },
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Morelia',
-        addressRegion: 'Michoacán',
-        addressCountry: 'MX',
-      },
       provider: { '@id': `${SITE}/#person` },
     },
     {
       '@type': 'WebSite',
       '@id': `${SITE}/#website`,
-      name: 'Diego Pasaye — Portfolio',
-      alternateName: 'Diego Pasaye',
+      name: 'Diego Pasaye',
+      alternateName: 'diegopasaye.dev',
       url: SITE,
       description:
         'Portafolio de Diego Pasaye, Desarrollador Full Stack en Morelia, Michoacán, con experiencia en productos web para construcción, comercio electrónico y gobierno.',
@@ -123,6 +107,12 @@ const jsonLd = {
       publisher: { '@id': `${SITE}/#person` },
       author: { '@id': `${SITE}/#person` },
     },
+  ],
+}
+
+const homeJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
     {
       '@type': 'ProfilePage',
       '@id': `${SITE}/#profilepage`,
@@ -131,6 +121,7 @@ const jsonLd = {
       isPartOf: { '@id': `${SITE}/#website` },
       about: { '@id': `${SITE}/#person` },
       mainEntity: { '@id': `${SITE}/#person` },
+      dateModified: LAST_UPDATED,
       inLanguage: 'es-MX',
       // Marks the most quotable, self-contained sections for AI assistants / voice.
       speakable: {
@@ -141,7 +132,7 @@ const jsonLd = {
         {
           '@type': 'SoftwareApplication',
           name: 'LicitacionesIA',
-          alternateName: 'LicitacionesIA por Nomatech',
+          alternateName: 'LicitacionesIA por NoMaTech',
           url: `${SITE}/licitacionesia`,
           sameAs: 'https://licitacionesia.nomatech.dev',
           description:
@@ -223,11 +214,14 @@ const jsonLd = {
   ],
 }
 
+function Script({ data }: { data: unknown }) {
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(data) }} />
+}
+
 export default function JsonLd() {
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
-    />
-  )
+  return <Script data={entitiesJsonLd} />
+}
+
+export function HomeJsonLd() {
+  return <Script data={homeJsonLd} />
 }

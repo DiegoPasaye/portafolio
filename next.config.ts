@@ -17,6 +17,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/licita',
+        destination: '/licitacionesia',
+        permanent: true,
+      },
+      {
         source: '/proyectos/:slug',
         destination: '/:slug',
         permanent: true,

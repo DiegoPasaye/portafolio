@@ -95,12 +95,12 @@ export default function Hero() {
             <span data-line className="block">
               Diego
             </span>
-          </span>
+          </span>{' '}
           <span className="line-mask">
             <span data-line className="block text-faint">
               Pasaye
             </span>
-          </span>
+          </span>{' '}
           <span data-fade className="mt-6 block font-mono text-sm font-normal leading-relaxed tracking-widest text-accent md:text-base">
             DESARROLLADOR FULL STACK Y FRONTEND EN MORELIA
           </span>

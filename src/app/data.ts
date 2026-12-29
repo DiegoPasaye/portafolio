@@ -80,9 +80,9 @@ export const projects: Project[] = [
     image: '/licitacionesiaProject.png',
     summary:
       'Plataforma y software de automatización para preparar licitaciones de obra pública en México, estructurando documentos económicos, técnicos y legales en un flujo ágil y auditable.',
-    seoTitle: 'LicitacionesIA | Automatización de licitaciones públicas | Diego Pasaye',
+    seoTitle: 'LicitacionesIA: software para licitaciones | Diego Pasaye',
     seoDescription:
-      'Caso de estudio de LicitacionesIA: software para automatizar licitaciones de obra pública en México, análisis de precios unitarios (APU), FASAR y preparación documental técnica y legal.',
+      'Caso de estudio de LicitacionesIA: software para licitaciones de obra pública en México, con precios unitarios (APU), FASAR y anexos técnicos y legales.',
     keyPhrases: [
       'automatización de licitaciones',
       'software para licitaciones',
@@ -286,7 +286,7 @@ export const projects: Project[] = [
       'Mi participación estuvo enfocada en el desarrollo de interfaces y experiencias de usuario para facilitar la conexión entre las piezas artesanales y sus compradores.',
     ],
     role: 'Participación en desarrollo frontend, dentro de un equipo de dos personas.',
-    tools: ['E-commerce', 'Desarrollo Full Stack'],
+    tools: ['E-commerce', 'Desarrollo frontend'],
     faqs: [
       {
         question: '¿Qué es Nakawé?',
@@ -476,7 +476,7 @@ export const secondaryCaseStudies: Project[] = [
       'Sistema de investigación y trading automatizado en Python para mercados de Ethereum de cinco minutos en Polymarket, con datos en tiempo real, modelos probabilísticos, ejecución de órdenes y análisis histórico.',
     seoTitle: 'Bot probabilístico para Polymarket y Ethereum | Diego Pasaye',
     seoDescription:
-      'Caso técnico de un sistema en Python para investigar mercados de Ethereum de cinco minutos en Polymarket: datos en tiempo real, probabilidades, ejecución maker, backtesting y observabilidad.',
+      'Caso técnico de un sistema en Python para investigar mercados de Ethereum en Polymarket: datos en tiempo real, modelos probabilísticos y backtesting.',
     keyPhrases: [
       'bot probabilístico para Polymarket',
       'trading automatizado de Ethereum',

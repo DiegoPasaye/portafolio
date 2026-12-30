@@ -7,7 +7,7 @@ import { SITE_NAME, SITE_URL } from '../site'
 const canonicalUrl = `${SITE_URL}/proyectos`
 const title = `Proyectos de ${SITE_NAME} | Desarrollo Full Stack`
 const description =
-  'Proyectos destacados de Diego Pasaye: automatización de licitaciones, SaaS con IA, comercio electrónico y gobierno digital.'
+  'Proyectos destacados de Diego Pasaye: automatización de licitaciones, cupones y precios, SaaS con IA, comercio electrónico y gobierno digital.'
 
 export const metadata: Metadata = {
   title,

@@ -26,7 +26,7 @@ const entitiesJsonLd = {
       image: `${SITE}/opengraph-image`,
       jobTitle: ['Desarrollador Full Stack', 'Desarrollador Frontend', 'Full Stack Developer'],
       description:
-        'Desarrollador Full Stack con más de 18 meses de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información, con experiencia en productos web para construcción, comercio electrónico y gobierno.',
+        'Desarrollador Full Stack con cerca de dos años de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información, con experiencia en productos web para construcción, comercio electrónico y gobierno.',
       email: 'mailto:pasayealvarado@gmail.com',
       knowsLanguage: ['es-MX', 'en'],
       address: {
@@ -56,6 +56,7 @@ const entitiesJsonLd = {
         'FASAR',
         'Next.js',
         'React',
+        'Angular',
         'JavaScript',
         'TypeScript',
         'HTML',
@@ -142,11 +143,22 @@ const homeJsonLd = {
           author: { '@id': `${SITE}/#person` },
         },
         {
+          '@type': 'SoftwareApplication',
+          name: 'DonOfertas',
+          url: `${SITE}/donofertas`,
+          sameAs: 'https://donofertas.com',
+          description:
+            'Sitio de cupones, historial de precios y alertas de Mercado Libre México, desarrollado de forma individual.',
+          applicationCategory: 'ShoppingApplication',
+          operatingSystem: 'Web',
+          author: { '@id': `${SITE}/#person` },
+        },
+        {
           '@type': 'SoftwareSourceCode',
           name: 'Nakawé',
           url: `${SITE}/nakawe`,
           description:
-            'Plataforma de comercio electrónico desarrollada en equipo para exhibir productos artesanales y facilitar su comercialización a nivel nacional.',
+            'Plataforma de comercio electrónico desarrollada en un equipo de dos para exhibir productos artesanales y facilitar su comercialización a nivel nacional.',
           author: { '@id': `${SITE}/#person` },
         },
         {

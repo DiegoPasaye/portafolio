@@ -3,7 +3,7 @@ import Marquee from './Marquee'
 import SectionHeading from './SectionHeading'
 import { skills } from '../data'
 
-const allTech = skills.flatMap((g) => g.items)
+const allTech = skills.flatMap((g) => g.items).map((t) => t.replace(' (básico)', ''))
 
 export default function About() {
   return (
@@ -15,7 +15,7 @@ export default function About() {
           <Reveal className="flex flex-col gap-5 text-base leading-relaxed text-muted md:text-lg">
             <p>
               Soy Desarrollador Full Stack y recién egresado de Ingeniería en Tecnologías de la
-              Información por la Universidad Tecnológica de Morelia. He participado en equipos pequeños
+              Información por la Universidad Tecnológica de Morelia (2022–2026). He participado en equipos pequeños
               para construir productos web en los sectores de construcción, comercio electrónico y gobierno.
             </p>
             <p>

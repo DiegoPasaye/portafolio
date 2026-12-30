@@ -2,11 +2,11 @@
 export const faqs = [
   {
     q: '¿Quién es Diego Pasaye?',
-    a: 'Diego Pasaye (DiegoPasaye) es un desarrollador Full Stack y Frontend de Morelia, Michoacán, México, con más de 18 meses de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información por la Universidad Tecnológica de Morelia.',
+    a: 'Diego Pasaye (DiegoPasaye) es un desarrollador Full Stack y Frontend de Morelia, Michoacán, México, con cerca de dos años de experiencia profesional y egresado de Ingeniería en Tecnologías de la Información por la Universidad Tecnológica de Morelia.',
   },
   {
     q: '¿Diego Pasaye es desarrollador full stack en Morelia?',
-    a: 'Sí. Vive en Morelia y desarrolla aplicaciones web completas: interfaces con React, Next.js y TypeScript, APIs con Python, FastAPI, Express o Spring Boot, y bases de datos MySQL y MongoDB.',
+    a: 'Sí. Vive en Morelia y desarrolla aplicaciones web completas: interfaces con React, Next.js y TypeScript, APIs con Python, FastAPI y Express, y bases de datos MySQL y MongoDB.',
   },
   {
     q: '¿Trabaja como desarrollador frontend?',
@@ -18,7 +18,7 @@ export const faqs = [
   },
   {
     q: '¿Qué proyectos ha desarrollado Diego Pasaye?',
-    a: 'LicitacionesIA (software para licitaciones de obra pública, en equipo con NoMaTech), BarberDeck (automatización para barberías con IA), Nakawé (comercio electrónico) y Pladiermo (gobierno digital), además de sitios como CUMICSA, MIA Bistro Caffé y NoMaTech.',
+    a: 'LicitacionesIA (software para licitaciones de obra pública, en equipo con NoMaTech), DonOfertas (cupones e historial de precios de Mercado Libre), BarberDeck (automatización para barberías con IA), Nakawé (comercio electrónico) y Pladiermo (gobierno digital), además de sitios como CUMICSA, MIA Bistro Caffé y NoMaTech.',
   },
   {
     q: '¿Cómo puedo contactar a Diego Pasaye?',

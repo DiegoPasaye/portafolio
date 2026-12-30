@@ -21,6 +21,7 @@ Construyo aplicaciones web con React, Next.js, TypeScript, Python y FastAPI.
 
 ## Proyectos
 - [LicitacionesIA](https://licitacionesia.nomatech.dev): licitaciones de obra pública, en equipo con NoMaTech
+- [DonOfertas](https://donofertas.com): cupones e historial de precios de Mercado Libre México
 - [BarberDeck](https://www.barberdeck.com/): automatización para barberías con IA
 - [Nakawé](https://nakawe.vercel.app): comercio electrónico de artesanías
 

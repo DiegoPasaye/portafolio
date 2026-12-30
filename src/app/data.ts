@@ -23,20 +23,21 @@ export const socials = [
 ]
 
 export const stats = [
-  { value: 4, suffix: '', label: 'PROYECTOS DESTACADOS' },
+  { value: 5, suffix: '', label: 'PROYECTOS DESTACADOS' },
   { value: 3, suffix: '', label: 'SECTORES' },
-  { value: 18, suffix: '+', label: 'MESES DE EXPERIENCIA' },
+  { value: 23, suffix: '', label: 'MESES DE EXPERIENCIA' },
 ]
 
 export const skills = [
-  { group: 'FRONTEND', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Tailwind CSS'] },
-  { group: 'BACKEND', items: ['Python', 'FastAPI', 'Express', 'APIs REST', 'Spring Boot'] },
-  { group: 'BASES DE DATOS', items: ['MySQL', 'MongoDB'] },
-  { group: 'HERRAMIENTAS', items: ['Git', 'GitHub', 'Bitbucket', 'Vercel', 'Figma'] },
+  { group: 'FRONTEND', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Angular', 'HTML/CSS', 'Tailwind CSS', 'Bootstrap'] },
+  { group: 'BACKEND', items: ['Python', 'FastAPI', 'Node.js', 'Express', 'APIs REST', 'Java', 'Spring Boot (básico)'] },
+  { group: 'BASES DE DATOS', items: ['MySQL', 'MongoDB', 'SQLite'] },
+  { group: 'HERRAMIENTAS', items: ['Git', 'GitHub', 'Bitbucket', 'Vercel', 'Cloudflare', 'Figma'] },
 ]
 
 export type ProjectSlug =
   | 'licitacionesia'
+  | 'donofertas'
   | 'barberdeck'
   | 'nakawe'
   | 'pladiermo'
@@ -62,6 +63,7 @@ export type Project = {
   keyPhrases: string[]
   overview: string[]
   sections?: ProjectSection[]
+  facts?: Array<[label: string, value: string]>
   role: string
   roleDetails?: string[]
   tools: string[]
@@ -184,6 +186,10 @@ export const projects: Project[] = [
         ],
       },
     ],
+    facts: [
+      ['Etapa', 'Nov. 2025 — Nov. 2026, en Cumicsa Construcciones'],
+      ['Equipo', 'Dos ingenieros'],
+    ],
     role: 'Desarrollo Full Stack en equipo (junto a Carlos Guijosa en NoMaTech).',
     roleDetails: [
       'Co-diseño y arquitectura de la solución full-stack y modelo de datos para expedientes de licitación.',
@@ -191,7 +197,7 @@ export const projects: Project[] = [
       'Implementación e integración de endpoints en FastAPI para la manipulación y extracción de datos de licitaciones.',
       'Optimización del rendimiento de la interfaz para manejar grandes volúmenes de partidas sin pérdida de fluidez.',
     ],
-    tools: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'Azure OCR', 'WebSockets', 'IA'],
+    tools: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'SQLAlchemy', 'Azure Document Intelligence', 'WebSockets'],
     faqs: [
       {
         question: '¿Qué es LicitacionesIA y para qué sirve?',
@@ -225,6 +231,90 @@ export const projects: Project[] = [
       },
     ],
     demo: 'https://licitacionesia.nomatech.dev',
+  },
+  {
+    slug: 'donofertas',
+    name: 'DonOfertas',
+    headline: 'Cupones e historial de precios de Mercado Libre',
+    image: '/donofertasProject.png',
+    summary:
+      'Sitio que muestra qué cupones de Mercado Libre México aplican a un producto, guarda su historial de precios y avisa por correo cuando baja.',
+    seoTitle: 'DonOfertas: cupones e historial de precios | Diego Pasaye',
+    seoDescription:
+      'Caso de estudio de DonOfertas: buscador de cupones, historial de precios y alertas de Mercado Libre México con React, TypeScript, Node.js y Cloudflare.',
+    keyPhrases: [
+      'cupones de Mercado Libre México',
+      'historial de precios',
+      'alertas de precio por correo',
+      'integración con la API de Mercado Libre',
+    ],
+    applicationSubCategory: 'Comparador de cupones y precios',
+    features: [
+      'Consulta de cupones aplicables a partir del link o ID de un producto.',
+      'Historial de precios con gráfica por producto.',
+      'Alertas por correo cuando baja el precio de un producto guardado.',
+      'Catálogo de perfumes comparados entre tiendas revisadas.',
+    ],
+    overview: [
+      'DonOfertas es un sitio independiente que reúne los cupones vigentes de Mercado Libre México y los cruza con el producto que la persona quiere comprar.',
+      'La mayoría de los cupones son de una sola tienda o piden compra mínima, así que es difícil saber cuál sirve. Al pegar un link, el sitio compara tienda, vendedor, monto mínimo y vigencia, y muestra los que aplican.',
+      'Está en línea desde diciembre de 2026 y a finales de ese mes su buscador cubría más de 60,000 productos y más de 6,000 perfumes. Es gratuito y se financia con el programa de afiliados de Mercado Libre.',
+    ],
+    sections: [
+      {
+        title: 'Arquitectura y decisiones técnicas',
+        items: [
+          {
+            heading: 'Páginas estáticas y de producto',
+            description:
+              'Las guías y listados se generan como HTML estático. Las páginas de producto cambian cada hora, por eso un Cloudflare Worker las entrega con el precio y el historial ya escritos en el HTML.',
+          },
+          {
+            heading: 'Integración con Mercado Libre',
+            description:
+              'Backend en Node.js y Express con OAuth 2.0, caché, reintentos y límite de peticiones para respetar el ritmo de la API oficial.',
+          },
+          {
+            heading: 'Procesos programados',
+            description:
+              'Tareas separadas actualizan ofertas, cupones, catálogo y precios, para que la falla de una no detenga a las demás.',
+          },
+          {
+            heading: 'Cuentas y alertas',
+            description:
+              'Cuentas, sesiones y listas en SQLite. Las alertas solo llegan a correos confirmados, agrupan las bajas y evitan repetir avisos.',
+          },
+        ],
+      },
+    ],
+    facts: [
+      ['Etapa', 'Desde diciembre de 2026, en línea'],
+      ['Equipo', 'Proyecto individual'],
+    ],
+    role: 'Desarrollo Full Stack individual.',
+    roleDetails: [
+      'Interfaz en React, TypeScript y Tailwind CSS.',
+      'API, integración con Mercado Libre y procesos programados en Node.js.',
+      'Despliegue en Cloudflare y posicionamiento técnico del sitio.',
+    ],
+    tools: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Node.js', 'Express', 'SQLite', 'Cloudflare Workers'],
+    faqs: [
+      {
+        question: '¿Qué es DonOfertas?',
+        answer:
+          'DonOfertas es un sitio mexicano independiente que reúne cupones vigentes de Mercado Libre México, guarda historial de precios y avisa por correo cuando un producto baja. No es una tienda ni forma parte de Mercado Libre.',
+      },
+      {
+        question: '¿Qué tecnologías usa DonOfertas?',
+        answer:
+          'React, TypeScript, Tailwind CSS y Vite en la interfaz; Node.js, Express y SQLite en el backend; y Cloudflare Workers para entregar las páginas de producto.',
+      },
+      {
+        question: '¿Cuál fue la participación de Diego Pasaye en DonOfertas?',
+        answer: 'Diego Pasaye desarrolló el proyecto de forma individual: interfaz, API, integración con Mercado Libre y despliegue.',
+      },
+    ],
+    demo: 'https://donofertas.com',
   },
   {
     slug: 'barberdeck',
@@ -276,17 +366,26 @@ export const projects: Project[] = [
       'Caso de estudio de Nakawé: plataforma de e-commerce desarrollada en equipo para exhibir productos artesanales y conectar comunidades con compradores.',
     keyPhrases: [
       'e-commerce de artesanías mexicanas',
-      'desarrollo frontend para e-commerce',
+      'desarrollo full stack para e-commerce',
       'plataforma para fundación mexicana',
       'comercio justo y artesanías',
     ],
     overview: [
-      'Participé en el desarrollo frontend de Nakawé, una plataforma web para una fundación mexicana enfocada en la preservación de tradiciones artesanales, sostenibilidad y desarrollo de comunidades.',
+      'Participé en el desarrollo Full Stack de Nakawé, una plataforma web para una fundación mexicana enfocada en la preservación de tradiciones artesanales, sostenibilidad y desarrollo de comunidades.',
       'El proyecto incluye una experiencia de e-commerce para presentar y comercializar piezas artesanales, junto con funcionalidades para explorar colecciones, productos y el trabajo de las comunidades.',
-      'Mi participación estuvo enfocada en el desarrollo de interfaces y experiencias de usuario para facilitar la conexión entre las piezas artesanales y sus compradores.',
+      'Trabajé en frontend y backend: colecciones y productos, flujo de compra, procesamiento de pagos y gestión de envíos.',
     ],
-    role: 'Participación en desarrollo frontend, dentro de un equipo de dos personas.',
-    tools: ['E-commerce', 'Desarrollo frontend'],
+    facts: [
+      ['Etapa', 'Jun. 2025 — Nov. 2025, en Fundación Nakawé'],
+      ['Equipo', 'Dos desarrolladores full stack'],
+    ],
+    role: 'Desarrollo Full Stack en un equipo de dos desarrolladores.',
+    roleDetails: [
+      'Colecciones y catálogo de productos.',
+      'Flujo de compra y procesamiento de pagos.',
+      'Gestión de envíos.',
+    ],
+    tools: ['React', 'Next.js', 'E-commerce'],
     faqs: [
       {
         question: '¿Qué es Nakawé?',
@@ -301,7 +400,7 @@ export const projects: Project[] = [
       {
         question: '¿Cuál fue la participación de Diego Pasaye en Nakawé?',
         answer:
-          'Diego Pasaye participó en el desarrollo frontend y en la construcción de interfaces y experiencias de usuario dentro de un equipo de dos personas.',
+          'Diego Pasaye fue desarrollador Full Stack en un equipo de dos: trabajó en colecciones y productos, flujo de compra, procesamiento de pagos y gestión de envíos.',
       },
     ],
     demo: 'https://nakawe.vercel.app',
@@ -323,10 +422,14 @@ export const projects: Project[] = [
     ],
     overview: [
       'Pladiermo es una Plataforma Digital de Entrega-Recepción para el Municipio de Morelia.',
-      'Participé en el desarrollo frontend de interfaces, formularios y recorridos de usuario para digitalizar procesos y actas de entrega-recepción.',
+      'En un equipo de cuatro desarrolladores, desarrollé con Angular 17 y TypeScript las interfaces, formularios y recorridos de usuario para digitalizar procesos y actas de entrega-recepción.',
     ],
-    role: 'Participación en desarrollo frontend institucional.',
-    tools: ['Frontend', 'Gobierno digital'],
+    facts: [
+      ['Etapa', 'Mar. 2024 — Sept. 2024, en la Contraloría Municipal de Morelia'],
+      ['Equipo', 'Cuatro desarrolladores'],
+    ],
+    role: 'Desarrollo frontend en un equipo de cuatro desarrolladores.',
+    tools: ['Angular 17', 'TypeScript', 'Gobierno digital'],
     faqs: [
       {
         question: '¿Qué es Pladiermo?',
@@ -340,7 +443,7 @@ export const projects: Project[] = [
       {
         question: '¿Cuál fue la participación de Diego Pasaye en Pladiermo?',
         answer:
-          'Diego Pasaye participó en el desarrollo frontend institucional de interfaces, formularios y recorridos de usuario.',
+          'Diego Pasaye fue desarrollador Frontend en un equipo de cuatro: desarrolló interfaces, formularios y recorridos de usuario con Angular 17 y TypeScript.',
       },
     ],
   },
@@ -538,29 +641,46 @@ export function getProjectBySlug(slug: string) {
   return caseStudyProjects.find((project) => project.slug === slug)
 }
 
-export const experience = [
+export const experience: Array<{
+  time: string
+  role: string
+  company: string
+  highlights: string[]
+  tools: string[]
+  caseStudy: ProjectSlug
+}> = [
   {
-    time: 'Nov. 2025 — Jun. 2026',
+    time: 'Nov. 2025 — Nov. 2026',
     role: 'Desarrollador Full Stack',
     company: 'Cumicsa Construcciones S.A. de C.V.',
-    description:
-      'Colaboré en un equipo de dos desarrolladores para diseñar y construir una plataforma full stack que digitaliza, centraliza y organiza procesos de licitación de obra pública para empresas constructoras en México.',
-    tools: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'IA'],
+    highlights: [
+      'Co-diseñé la arquitectura y el modelo de datos de LicitacionesIA, software para licitaciones de obra pública, en un equipo de dos ingenieros.',
+      'Desarrollé la interfaz interactiva de expedientes, matrices de precios y estados, y optimicé vistas con cientos de partidas.',
+      'Integré endpoints para extraer y manipular datos en un producto que procesa convocatorias con OCR, estructura módulos económicos, técnicos y legales, y genera entregables en Excel y PDF.',
+    ],
+    tools: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'SQLAlchemy', 'Azure Document Intelligence', 'WebSockets'],
+    caseStudy: 'licitacionesia',
   },
   {
     time: 'Jun. 2025 — Nov. 2025',
     role: 'Desarrollador Full Stack',
     company: 'Fundación Nakawé',
-    description:
-      'Desarrollé, junto con un equipo de dos personas, una plataforma de comercio electrónico para exhibir productos artesanales y facilitar su comercialización a nivel nacional.',
-    tools: ['E-commerce', 'Desarrollo Full Stack'],
+    highlights: [
+      'Desarrollé funcionalidades de frontend y backend para un comercio electrónico de artesanías, en un equipo de dos desarrolladores full stack.',
+      'Trabajé en colecciones y productos, flujo de compra, procesamiento de pagos y gestión de envíos.',
+    ],
+    tools: ['React', 'Next.js'],
+    caseStudy: 'nakawe',
   },
   {
     time: 'Mar. 2024 — Sept. 2024',
     role: 'Desarrollador Frontend',
     company: 'Contraloría Municipal de Morelia',
-    description:
-      'Participé en el desarrollo de Pladiermo, plataforma institucional para gestionar procesos y actas de entrega-recepción en la administración municipal.',
-    tools: ['Frontend', 'Gobierno digital'],
+    highlights: [
+      'Desarrollé interfaces, formularios y recorridos de usuario de Pladiermo para digitalizar procesos y actas de entrega-recepción del Municipio de Morelia.',
+      'Trabajé con Angular 17 y TypeScript en un equipo de cuatro desarrolladores.',
+    ],
+    tools: ['Angular 17', 'TypeScript'],
+    caseStudy: 'pladiermo',
   },
 ]

@@ -2,10 +2,10 @@ import type { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Diego Pasaye — Software Engineer',
+    name: 'Diego Pasaye — Desarrollador Full Stack',
     short_name: 'Diego Pasaye',
     description:
-      'Portfolio of Diego Pasaye, a junior full stack engineer in Morelia, México building React, Next.js, FastAPI, and Supabase web applications.',
+      'Portafolio de Diego Pasaye, desarrollador Full Stack en Morelia, México. Aplicaciones web con React, Next.js, TypeScript, Python y FastAPI.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0a0a0a',

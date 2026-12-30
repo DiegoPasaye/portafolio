@@ -1,11 +1,12 @@
 'use client'
 
+import Link from 'next/link'
 import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import SectionHeading from './SectionHeading'
 import Reveal from './Reveal'
-import { experience } from '../data'
+import { experience, getProjectBySlug } from '../data'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -53,7 +54,11 @@ export default function Experience() {
                   <span className="font-mono text-xs tracking-widest text-accent">{job.time}</span>
                   <h3 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl">{job.role}</h3>
                   <p className="text-muted">{job.company}</p>
-                  <p className="mt-3 max-w-xl leading-relaxed text-muted">{job.description}</p>
+                  <ul className="mt-3 max-w-2xl list-disc space-y-2 pl-5 leading-relaxed text-muted marker:text-accent">
+                    {job.highlights.map((h) => (
+                      <li key={h}>{h}</li>
+                    ))}
+                  </ul>
                   <div className="mt-4 flex flex-wrap gap-2">
                     {job.tools.map((t) => (
                       <span
@@ -64,6 +69,12 @@ export default function Experience() {
                       </span>
                     ))}
                   </div>
+                  <Link
+                    href={`/${job.caseStudy}`}
+                    className="mt-5 inline-flex text-sm font-medium transition-colors hover:text-accent"
+                  >
+                    Ver caso de {getProjectBySlug(job.caseStudy)?.name} →
+                  </Link>
                 </div>
               </Reveal>
             ))}

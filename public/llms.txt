@@ -1,6 +1,6 @@
 # Diego Pasaye
 
-> Diego Pasaye (DiegoPasaye) es desarrollador Full Stack y Frontend en Morelia, Michoacán, México, con más de 18 meses de experiencia profesional. Construye productos web con React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial para construcción, comercio electrónico, gobierno y servicios.
+> Diego Pasaye (DiegoPasaye) es desarrollador Full Stack y Frontend en Morelia, Michoacán, México, con cerca de dos años de experiencia profesional. Construye productos web con React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial para construcción, comercio electrónico, gobierno y servicios.
 
 ## Canonical pages
 
@@ -9,6 +9,7 @@
 - [Desarrollador Frontend en Morelia](https://diegopasaye.dev/desarrollador-frontend-morelia): experiencia en interfaces con React, Next.js y TypeScript.
 - [Todos los proyectos](https://diegopasaye.dev/proyectos): catálogo de casos de estudio destacados de Diego Pasaye.
 - [LicitacionesIA](https://diegopasaye.dev/licitacionesia): caso de estudio de automatización de licitaciones públicas de obra pública en México, estructuración de propuestas económicas (APU, FASAR), técnicas y legales.
+- [DonOfertas](https://diegopasaye.dev/donofertas): caso de estudio de cupones, historial de precios y alertas de Mercado Libre México, desarrollado de forma individual.
 - [BarberDeck](https://diegopasaye.dev/barberdeck): caso de estudio de SaaS para barberías con asistente de IA y WhatsApp.
 - [Nakawé](https://diegopasaye.dev/nakawe): caso de estudio de e-commerce para una fundación mexicana, desarrollado en equipo.
 - [Pladiermo](https://diegopasaye.dev/pladiermo): caso de estudio de plataforma de entrega-recepción para el Municipio de Morelia.
@@ -22,8 +23,8 @@
 - Rol: Desarrollador Full Stack.
 - Stack principal: React, Next.js, TypeScript, Python, FastAPI, APIs REST, MySQL, MongoDB, inteligencia artificial y automatización de procesos.
 - Educación: Ingeniería en Tecnologías de la Información, Universidad Tecnológica de Morelia (2022–2026).
-- Experiencia: desarrollo frontend para gobierno y desarrollo full stack para comercio electrónico y automatización de licitaciones.
-- Trayectoria: más de 18 meses de experiencia profesional entre gobierno, comercio electrónico y construcción.
+- Experiencia: desarrollo frontend para gobierno y desarrollo full stack para comercio electrónico y automatización de licitaciones (LicitacionesIA, en Cumicsa Construcciones, de noviembre de 2025 a noviembre de 2026).
+- Trayectoria: cerca de dos años de experiencia profesional entre gobierno, comercio electrónico y construcción.
 - Investigación técnica: sistema en Python con datos en tiempo real, modelos probabilísticos, ejecución maker, backtesting y simulaciones Monte Carlo para mercados de predicción. Está en I+D; no representa una promesa de rentabilidad.
 - Idioma: inglés con competencia básica profesional.
 - Disponible para: oportunidades Full Stack en México y equipos remotos internacionales.

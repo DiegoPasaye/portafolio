@@ -4,7 +4,7 @@
 
 ## Identity
 
-Diego Pasaye (DiegoPasaye) es desarrollador Full Stack y Frontend en Morelia, Michoacán, México, con más de 18 meses de experiencia profesional. Es egresado de Ingeniería en Tecnologías de la Información por la Universidad Tecnológica de Morelia (2022–2026). Construye productos web enfocados en construcción, comercio electrónico, gobierno y servicios.
+Diego Pasaye (DiegoPasaye) es desarrollador Full Stack y Frontend en Morelia, Michoacán, México, con cerca de dos años de experiencia profesional. Es egresado de Ingeniería en Tecnologías de la Información por la Universidad Tecnológica de Morelia (2022–2026). Construye productos web enfocados en construcción, comercio electrónico, gobierno y servicios.
 
 ## Professional focus
 
@@ -18,21 +18,21 @@ Diego Pasaye (DiegoPasaye) es desarrollador Full Stack y Frontend en Morelia, Mi
 
 ### Cumicsa Construcciones S.A. de C.V. — Desarrollador Full Stack
 
-Morelia, Michoacán, México. Noviembre de 2025 a junio de 2026.
+Morelia, Michoacán, México. Noviembre de 2025 a noviembre de 2026.
 
-Colaboró en un equipo de dos desarrolladores para diseñar y construir una plataforma full stack que digitaliza, centraliza y organiza procesos de licitación de obra pública para empresas constructoras.
+En un equipo de dos ingenieros, co-diseñó la arquitectura y el modelo de datos de LicitacionesIA; desarrolló la interfaz interactiva de expedientes, matrices de precios y estados, integró endpoints para extraer y manipular datos, y optimizó vistas con cientos de partidas.
 
 ### Fundación Nakawé — Desarrollador Full Stack
 
 Morelia, Michoacán, México. Junio de 2025 a noviembre de 2025.
 
-Desarrolló, junto con un equipo de dos personas, una plataforma de comercio electrónico para exhibir productos artesanales y facilitar su comercialización a nivel nacional.
+En un equipo de dos desarrolladores full stack, desarrolló funcionalidades de frontend y backend para un comercio electrónico de artesanías: colecciones y productos, flujo de compra, procesamiento de pagos y gestión de envíos. Tecnologías: React y Next.js.
 
 ### Contraloría Municipal de Morelia — Desarrollador Frontend
 
 Morelia, Michoacán, México. Marzo de 2024 a septiembre de 2024.
 
-Participó en el desarrollo frontend de Pladiermo, con interfaces, formularios y recorridos de usuario para digitalizar procesos y actas de entrega-recepción.
+En un equipo de cuatro desarrolladores, desarrolló interfaces, formularios y recorridos de usuario de Pladiermo para digitalizar procesos y actas de entrega-recepción. Tecnologías: Angular 17 y TypeScript.
 
 ## Case studies
 
@@ -45,6 +45,13 @@ Short summary: LicitacionesIA es una plataforma y software de automatización pa
 Technologies: React, Next.js, TypeScript, Python, FastAPI, SQLAlchemy, Azure Document Intelligence (OCR), WebSockets.
 Role: Diego Pasaye colaboró como Desarrollador Full Stack en un equipo de dos ingenieros (junto a Carlos Guijosa en NoMaTech), desarrollando interfaces web interactivas, integración de APIs y optimización del flujo documental.
 
+### DonOfertas
+
+Canonical portfolio page: https://diegopasaye.dev/donofertas
+
+DonOfertas es un sitio independiente que muestra qué cupones de Mercado Libre México aplican a un producto, guarda su historial de precios y avisa por correo cuando baja. En línea desde diciembre de 2026. Diego lo desarrolló de forma individual. No es una tienda ni forma parte de Mercado Libre. Sitio público: https://donofertas.com
+Technologies: React, TypeScript, Tailwind CSS, Vite, Node.js, Express, SQLite y Cloudflare Workers.
+
 ### BarberDeck
 
 Canonical portfolio page: https://diegopasaye.dev/barberdeck
@@ -55,7 +62,7 @@ BarberDeck es una plataforma de automatización para barberías que combina un p
 
 Canonical portfolio page: https://diegopasaye.dev/nakawe
 
-Nakawé es una plataforma de comercio electrónico desarrollada en equipo para una fundación mexicana enfocada en tradiciones artesanales, sostenibilidad y desarrollo de comunidades. La participación de Diego estuvo enfocada en el desarrollo de interfaces y experiencias de usuario.
+Nakawé es una plataforma de comercio electrónico desarrollada en equipo para una fundación mexicana enfocada en tradiciones artesanales, sostenibilidad y desarrollo de comunidades. Diego fue desarrollador Full Stack en un equipo de dos.
 
 ### Pladiermo
 

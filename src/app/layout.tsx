@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Diego Pasaye | Desarrollador Full Stack y Frontend en Morelia',
     description:
-      'Desarrollador Full Stack en Morelia, Michoacán, con más de 18 meses de experiencia profesional. React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial.',
+      'Desarrollador Full Stack en Morelia, Michoacán, con cerca de dos años de experiencia profesional. React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial.',
     url: 'https://diegopasaye.dev',
     siteName: 'Diego Pasaye',
     locale: 'es_MX',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Diego Pasaye | Desarrollador Full Stack y Frontend en Morelia',
-    description: 'Más de 18 meses de experiencia profesional con React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial.',
+    description: 'Cerca de dos años de experiencia profesional con React, Next.js, TypeScript, Python, FastAPI e inteligencia artificial.',
   },
   robots: {
     index: true,

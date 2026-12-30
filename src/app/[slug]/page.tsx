@@ -209,6 +209,17 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-muted">{project.summary}</p>
 
+          {project.facts ? (
+            <dl className="mt-10 grid gap-6 sm:grid-cols-2">
+              {project.facts.map(([label, value]) => (
+                <div key={label}>
+                  <dt className="font-mono text-xs tracking-widest text-faint uppercase">{label}</dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-muted">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
+
           <div className="mt-10 border-y border-line py-6">
             <h2 className="font-mono text-xs tracking-widest text-faint">PARTICIPACIÓN DE DIEGO PASAYE</h2>
             <p className="mt-3 leading-relaxed text-muted">{project.role}</p>
